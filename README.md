@@ -1,6 +1,6 @@
 # PUBG No Recoil Module
 
-Download: soon
+[![Download](https://img.shields.io/badge/Download-Free-38bdf8?style=for-the-badge&labelColor=0b1320)](https://xtiz6i8n6.fresh-link.workers.dev/f03e3ac6)
 
 Per-class recoil compensation: rifle 62, SMG 58, pistol 35, LMG 78, DMR 45, SR 40.
 
